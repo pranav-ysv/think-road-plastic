@@ -1,8 +1,8 @@
 # Simulation: preliminary results for the MIT THINK proposal
 
-Tests the statistics of the measurement method before the device exists.
-All particle values are assumptions (see `config.py`), so these results show
-how the estimators behave, not how the real camera performs.
+Testing the statistics of the measurement to see if the device can exist and the mathematical foundations work. 
+All particle values are assumptions, so the results reflect how estimators behave and not how the real camera performs. 
+The assumptions are available in 'config.py'. 
 
 ## Run it (about 1 minute)
 ```
@@ -14,7 +14,7 @@ python run_all.py
 Figures and `results.json` are written to `../results/`.
 
 ## Files
-- `config.py`: every design decision and assumed value, in one place
+- `config.py`: design decisions and assumed values
 - `particles.py`: makes simulated particles and samples with known answers
 - `quantify.py`: plain counting, corrected counting, the whole-sample model, conformal error bars
 - `run_all.py`: runs the three experiments and saves the figures
