@@ -1,9 +1,8 @@
 """
-Generates simulated particles and samples.
+This generates simulated particles and samples.
 
-Big idea: each particle is just a few measured values (glow, near-UV
-reflectance, visible brightness) drawn around its class average. A
-"sample" is a bag of particles mixed in known proportions, so the true
+Each particle is just a few measured values drawn around its class average. A
+sample is a bag of particles mixed in known proportions, so the true
 answer is always known and every method can be scored exactly.
 """
 import numpy as np
@@ -54,8 +53,7 @@ def field_proportions(rng, paint_range=C.PAINT_RANGE):
 def make_samples(n_samples, noise, rng, weathering=1.0, paint_range=C.PAINT_RANGE,
                  weathering_range=None):
     """A list of samples. Returns features per sample and the true class shares.
-    If weathering_range is given, each sample gets its own random weathering
-    (used only to augment the whole-sample model's synthetic training data)."""
+    If weathering_range is given, each sample gets its own random weathering"""
     feats, truths = [], []
     for _ in range(n_samples):
         if weathering_range is not None:
